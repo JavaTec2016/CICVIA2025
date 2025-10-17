@@ -1,0 +1,39 @@
+#header {
+    background-color: #182953 !important;
+}
+#main .carousel-item img {
+    max-height: 85vh;
+    object-fit: cover;
+    opacity: 0.65;
+}
+.overlay {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, .5);
+    color: white;
+    z-index: 1;
+}
+body{
+    background-color: #BADFD8;
+}
+#lugarfechas img{
+    max-width: 100%;
+}
+#footer {
+    background-color: #4855e3;
+}
+
+footer a, p {
+    color: white;
+}
+
+#ponentes p{
+    color: black;
+}
+
+section{
+    scroll-margin-top: 86px;
+}
